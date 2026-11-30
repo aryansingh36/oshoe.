@@ -1,0 +1,54 @@
+.navbar {
+  position: relative;
+  z-index: 10;               /* stays above the hero video */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 92px;
+  padding: 0 62px;
+  background: #dcd8d8;
+  border-top: 4px solid #222;
+}
+
+.navbar-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 14px;
+}
+
+.navbar-links a {
+   display: inline-block;
+   padding: 8px 16px;
+  color: #222;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+    background-color: #4ea571;
+    border-radius: 5px;
+    transform: scale(1.1);
+    color: #fff;
+  
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .navbar-logo {
+    font-size: 1.5rem;
+  }
+
+  .navbar-links {
+    gap: 20px;
+  }
+}
